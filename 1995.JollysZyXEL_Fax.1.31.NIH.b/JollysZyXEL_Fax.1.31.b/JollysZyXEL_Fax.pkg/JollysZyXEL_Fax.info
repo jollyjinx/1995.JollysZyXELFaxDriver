@@ -1,0 +1,12 @@
+# Jollys Modem Driver  Package Info file
+#
+Title				JollysZyXEL_Fax.pkg
+Version				Version 1.31 ( 21.Mar 1995 23:46:26 )
+DefaultLocation		/usr/lib/NextPrinter
+Relocatable			NO
+Application			NO
+DiskName			JollysZyXEL_Fax #%d
+
+Description		JollysZyXEL_Fax is a send-Fax modem driver for ZyXEL modems. For further instructions read the README.rtf and the ReleaseNotes.rtf.
+
+DeleteWarning	Be aware that you first have to deinstall the Fax from your NetInfo database with the /NextApps/PrinterManager.app before deleting this package.
